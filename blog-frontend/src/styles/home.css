@@ -1,0 +1,86 @@
+/* -----------------------------
+   HOME PAGE — POSTS GRID
+--------------------------------*/
+.home-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  margin-top: 60rem
+}
+
+.home-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Grid layout */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* -----------------------------
+   POST CARD
+--------------------------------*/
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.post-title h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+/* Meta */
+.post-meta {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Post image */
+.post-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+  object-fit: cover;
+}
+
+/* Like + View buttons */
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.post-actions button,
+.post-actions a {
+  padding: 8px 14px;
+  background-color: #00b4d8;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.25s;
+}
+
+.post-actions button:hover,
+.post-actions a:hover {
+  background-color: #0077a3;
+}

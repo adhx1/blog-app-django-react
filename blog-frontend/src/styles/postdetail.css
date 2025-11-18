@@ -1,0 +1,130 @@
+/* -----------------------------
+   POST DETAIL PAGE
+--------------------------------*/
+
+.postdetail-container {
+  max-width: 900px;
+  margin: 110px auto 40px;
+  padding: 0 20px;
+  margin-top: 14.5rem;
+}
+
+.postdetail-container h2 {
+  font-size: 2rem;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Main Image */
+.detail-image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+}
+
+/* Post Content */
+.post-content {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #333;
+  white-space: pre-wrap;
+}
+
+/* Actions: Like, Edit, Delete */
+.detail-actions {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0 25px;
+}
+
+.detail-actions button {
+  padding: 10px 18px;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: 0.25s;
+}
+
+.detail-actions button:hover {
+  background-color: #023e8a;
+}
+
+/* Like button style */
+.detail-actions button:first-child {
+  background-color: #ef476f;
+}
+
+.detail-actions button:first-child:hover {
+  background-color: #d90429;
+}
+
+/* --------------------------------
+   COMMENTS SECTION (matches UI)
+--------------------------------*/
+.comments {
+  margin-top: 40px;
+}
+
+.comments h4 {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+
+.comments-list {
+  margin-bottom: 20px;
+}
+
+.comment {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.comment p {
+  margin-top: 3px;
+}
+
+.comment-time {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Comment form */
+.comment-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.comment-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.comment-form button {
+  padding: 10px 16px;
+  background-color: #0077b6;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.comment-form button:hover {
+  background-color: #023e8a;
+}

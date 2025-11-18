@@ -1,0 +1,106 @@
+/* Center the form on the page */
+body {
+  background-color: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Login form container */
+.login-container {
+  background-color: #fff;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  
+}
+
+/* Heading */
+.login-container h2 {
+  color: #28a745;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Form inputs */
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-container input {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+
+/* Submit button */
+.login-container button {
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #1e7e34;
+}
+
+/* Optional: forgot password link */
+.login-container .forgot {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.login-container .forgot a {
+  color: #28a745;
+  text-decoration: none;
+}
+
+.login-container .forgot a:hover {
+  text-decoration: underline;
+}
+
+/* Redirect text under the login form */
+.login-container .redirect-text {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* The clickable link */
+.login-container .redirect-text a {
+  color: #28a745;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for the link */
+.login-container .redirect-text a:hover {
+  text-decoration: underline;
+  color: #1e7e34;
+}
+
